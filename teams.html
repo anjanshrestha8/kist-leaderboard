@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1 id="title">Teams</h1>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html">Leaderboard</a>
+      <a href="attendance.html">Attendance</a>
+      <a href="teams.html" aria-current="page">Teams</a>
+    </nav>
+    <section class="panel" aria-labelledby="title">
+      <div class="board">
+        <div class="cols" aria-hidden="true"><span>Rank</span><span>Team</span><span class="num">Points</span></div>
+        <ol id="team-rows" class="rows"></ol>
+      </div>
+      <p id="meta" class="meta">Loading teams…</p>
+    </section>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+  <script type="module" src="teams.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wide">
+    <h1 id="title">Attendance</h1>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html">Leaderboard</a>
+      <a href="attendance.html" aria-current="page">Attendance</a>
+      <a href="teams.html">Teams</a>
+    </nav>
+    <section class="panel" aria-labelledby="title">
+      <div class="board">
+        <div class="scroll">
+          <table id="attendance" class="attendance">
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="legend">
+        <span><span class="dot p" aria-hidden="true">✓</span>Present</span>
+        <span><span class="dot a" aria-hidden="true">✕</span>Absent</span>
+        <span><span class="dot q" aria-hidden="true">?</span>Unrecognised entry, not counted</span>
+        <span><span class="dot none" aria-hidden="true"></span>Not recorded</span>
+      </p>
+      <p id="meta" class="meta">Loading attendance…</p>
+    </section>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+  <script type="module" src="attendance.js"></script>
+</body>
+</html>

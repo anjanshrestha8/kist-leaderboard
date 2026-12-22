@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class Leaderboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="toolbar"><button id="find-me" class="screen-btn" type="button" hidden><span aria-hidden="true">📍</span> Find me</button><a id="screen-link" class="screen-btn" href="?screen"><span aria-hidden="true">📺</span> Classroom screen mode</a></div>
+    <h1 id="title">Class Leaderboard</h1>
+
+    <section id="day" class="day-banner" hidden></section>
+
+    <section id="star" class="star-card" aria-live="polite" hidden></section>
+
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" aria-current="page">Leaderboard</a>
+      <a href="attendance.html">Attendance</a>
+      <a href="teams.html">Teams</a>
+    </nav>
+    <section class="panel" aria-labelledby="title">
+      <div id="board" class="board">
+        <div class="cols" aria-hidden="true">
+          <span>Rank</span><span>Player</span><span class="num commits-col" hidden>Commits</span><span class="num">Points</span>
+        </div>
+        <ol id="rows" class="rows"></ol>
+      </div>
+      <p id="meta" class="meta">Loading scores…</p>
+      <div id="missing" class="notice" hidden></div>
+    </section>
+
+
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+
+  <dialog id="card" class="card" aria-labelledby="card-name">
+    <button class="close" type="button" aria-label="Close">✕</button>
+    <div id="card-body"></div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
