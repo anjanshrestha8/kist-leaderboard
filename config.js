@@ -1,7 +1,7 @@
 // Where the scores come from.
 // Local sample: 'data.csv'.
 // Google Sheet: File > Share > Publish to web > pick tab > CSV > Publish, paste URL here.
-export const csvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSAxVDYf1wln63C00iY5PZZlzCZ-ZuHZXcnSf2_90jmg2rPut5naPorZrwn8FFaGuZig5hGttqNzr5m/pub?gid=0&single=true&output=csv';
+export const csvUrl = 'https://docs.google.com/spreadsheets/d/104LDgn3muNY4K7E3HHk4WAyKGaQ9Zn8b_eSxA5mkF_U/edit?gid=0#gid=0';
 
 // Attendance tab: publish just the Attendance tab as CSV (its link differs from the scores link).
 export const attendanceCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSAxVDYf1wln63C00iY5PZZlzCZ-ZuHZXcnSf2_90jmg2rPut5naPorZrwn8FFaGuZig5hGttqNzr5m/pub?gid=842556405&single=true&output=csv';
@@ -22,4 +22,3 @@ export const screenRefreshSeconds = 60;
 
 // Day tracker: a "Days" tab with columns day, date (YYYY-MM-DD), topic. Leave '' to hide the banner.
 export const daysCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSAxVDYf1wln63C00iY5PZZlzCZ-ZuHZXcnSf2_90jmg2rPut5naPorZrwn8FFaGuZig5hGttqNzr5m/pub?gid=1252810562&single=true&output=csv';
-
