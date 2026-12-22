@@ -21,4 +21,4 @@ export const levels = [[0, 'Rookie'], [10, 'Coder'], [25, 'Hacker'], [45, 'Legen
 export const screenRefreshSeconds = 60;
 
 // Day tracker: a "Days" tab with columns day, date (YYYY-MM-DD), topic. Leave '' to hide the banner.
-export const daysCsvUrl = 'hhttps://docs.google.com/spreadsheets/d/e/2PACX-1vRvc3L_YUnbnB13MOk1Mz5pk86B2gvUf7P95YrqbAt2Oe9PehlgZ9hELlvEwYpKFe_hkf-_jDvF5-CQ/pub?gid=1365255943&single=true&output=csv';
+export const daysCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRvc3L_YUnbnB13MOk1Mz5pk86B2gvUf7P95YrqbAt2Oe9PehlgZ9hELlvEwYpKFe_hkf-_jDvF5-CQ/pub?gid=1365255943&single=true&output=csv';
